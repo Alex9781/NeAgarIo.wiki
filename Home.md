@@ -1,5 +1,5 @@
 ## Добро пожаловать в Вики проекта по дисциплине технологии и методы программирования.
-![](https://st.depositphotos.com/2000885/1902/i/600/depositphotos_19021343-stock-photo-red-heart.jpg)
+![](https://media.discordapp.net/attachments/770754016711802913/815617055860195363/Untitled_Diagram.png)
 
 
 [Диаграмма структуры репозитория](https://clck.ru/TV2kE)
