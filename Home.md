@@ -2,7 +2,7 @@
 
 
 
-
+![](https://media.discordapp.net/attachments/770754016711802913/817379480133042186/9fe51e26.jpg?width=960&height=537)
 
 
 
